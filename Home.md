@@ -8,3 +8,4 @@ https://github.com/zaproxy/zaproxy/wiki/RegTestsDemo
 * ZAProxy download, unzip
 * Eclipse download, unzip
 * create project, git clone, run om server
+* apt-get install ant
